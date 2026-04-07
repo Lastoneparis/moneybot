@@ -1,0 +1,1 @@
+"""MoneyBot agents package."""
