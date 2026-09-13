@@ -1,0 +1,1 @@
+REST API for a task management app with user auth, CRUD for projects and tasks, task assignment, due dates, and priority levels

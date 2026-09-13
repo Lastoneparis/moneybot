@@ -1,3 +1,13 @@
 50 ChatGPT Prompts for Entrepreneurs | €9.99 | https://buy.stripe.com/28E9AU0zi60fg0l2v16c000
 Python One-Liners: 100 Tricks Every Dev Needs | €4.99 | https://buy.stripe.com/dRm6oI3Lu74jcO97Pl6c001
 The 2026 AI Money Machine — 30 Tools & Workflows | €14.99 | https://buy.stripe.com/9B69AU95O4Wb8xT0mT6c002
+API Starter Templates — Node.js & Python (10 Production-Ready APIs) | EUR 19.99 | https://buy.stripe.com/14AaEY95O74j6pLd9F6c003
+Deploy Like a Pro — VPS Setup & CI/CD Guide | EUR 7.99 | https://buy.stripe.com/aFabJ2bdWfAPbK5b1x6c004
+Solidity Smart Contract Kit — 15 Templates | EUR 24.99 | https://buy.stripe.com/aFa4gAdm4agv3dz6Lh6c005
+10 ATS-Optimized Resume Templates (LaTeX + DOCX) | EUR 9.99 | https://buy.stripe.com/6oU3cweq860f9BX2v16c006
+10 ATS-Optimized Resume Templates (LaTeX + DOCX) | EUR 9.99 | https://buy.stripe.com/8x200kdm40FV9BX5Hd6c007
+Python Developer Cheatsheet 2026 (50 pages PDF-ready) | EUR 4.99 | https://buy.stripe.com/6oU4gA81K1JZ01nd9F6c008
+Production API Starter Kit — Node.js + Python (Full Source Code) | EUR 19.99 | https://buy.stripe.com/dRm6oI1DmcoD6pL3z56c009
+15 Solidity Smart Contracts — Production-Ready (Hardhat + Tests) | EUR 24.99 | https://buy.stripe.com/3cI00k1DmcoDbK56Lh6c00a
+500 ChatGPT/Claude Prompts — Business, Coding, Marketing, Writing | EUR 14.99 | https://buy.stripe.com/9B69AUeq8ewL3dz1qX6c00b
+DevOps Playbook — Deploy Anything to Production in 30 Minutes | EUR 7.99 | https://buy.stripe.com/aFa8wQbdWbkz29vfhN6c00c

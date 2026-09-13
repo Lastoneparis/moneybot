@@ -1,0 +1,1 @@
+Build a Python script that scrapes product prices from Amazon given a list of ASINs, saves results to CSV with price history tracking
